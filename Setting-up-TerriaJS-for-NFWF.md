@@ -1,3 +1,4 @@
+## Useful endpoints: 
 Test TerriaJS instance at NERACOOS: 
 http://neracoos.org:8201
 
@@ -5,7 +6,8 @@ Data Source Editor here:
 http://terria.io/DataSourceEditor/
 (e.g. try scrolling to the bottom, dropping the URL "http://neracoos.org/terriaconfig/neracoos.json" in there, and clicking "load")
 
-Some lessons that @rsignell-usgs has learned:
+## lessons learned
+(starting with lessons that @rsignell-usgs has learned):
 
 1) you can set autoplay to false so that time dependent layers don't
 start playing automatically, which is *never* what I want.
