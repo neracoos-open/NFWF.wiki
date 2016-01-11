@@ -1,0 +1,10 @@
+
+1) you can set autoplay to false so that time dependent layers don't
+start playing automatically, which is *never* what I want.
+https://github.com/rsignell-usgs/map/blob/rich/index.js#L241
+
+2) You can set the initial view to be the gulf of maine
+https://github.com/rsignell-usgs/map/blob/rich/wwwroot/init/nfwf.json#L15-L20
+
+3) You can change the default base map:
+https://github.com/rsignell-usgs/map/blob/rich/wwwroot/init/nfwf.json#L21
