@@ -8,9 +8,15 @@ start playing automatically, which is *never* what I want.
 https://github.com/rsignell-usgs/map/blob/rich/index.js#L241
 
 2) You can set the initial view to be the gulf of maine
-https://github.com/rsignell-usgs/map/blob/rich/wwwroot/init/nfwf.json#L15-L20
+https://github.com/rsignell-usgs/map/blob/rich/wwwroot/testing/nfwf.json#L15-L20
 
 3) You can change the default base map:
-https://github.com/rsignell-usgs/map/blob/rich/wwwroot/init/nfwf.json#L21
+https://github.com/rsignell-usgs/map/blob/rich/wwwroot/testing/nfwf.json#L21
+
+4) Add the domain of every data source to the `proxyDomains` list in `config.json`:
+https://github.com/rsignell-usgs/ehzrap/blob/master/config/config.json#L2-L27
+
+5) If the server supports CORS, then add it to the `corsDomains` list in the dataset specification file:
+https://github.com/rsignell-usgs/ehzrap/blob/master/config/config.json#L2-L27
 
 
