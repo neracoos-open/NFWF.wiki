@@ -1,10 +1,12 @@
 ## Useful endpoints 
-Test TerriaJS instance at NERACOOS: 
+* Test TerriaJS instance at NERACOOS: 
 http://neracoos.org:8201
 
-Data Source Editor here: 
+* Data Source Editor:
 http://terria.io/DataSourceEditor/
 (e.g. try scrolling to the bottom, dropping the URL "http://neracoos.org/terriaconfig/neracoos.json" in there, and clicking "load")
+
+* Developer's Handbook: https://github.com/NICTA/nationalmap/wiki/Developers'-Handbook
 
 ## TerriaJS tips
 
