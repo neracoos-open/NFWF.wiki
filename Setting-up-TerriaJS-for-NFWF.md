@@ -1,4 +1,4 @@
-## Useful endpoints 
+## Useful links 
 * Test TerriaJS instance at NERACOOS: 
 http://neracoos.org:8201
 
@@ -7,6 +7,8 @@ http://terria.io/DataSourceEditor/
 (e.g. try scrolling to the bottom, dropping the URL "http://neracoos.org/terriaconfig/neracoos.json" in there, and clicking "load")
 
 * Developer's Handbook: https://github.com/NICTA/nationalmap/wiki/Developers'-Handbook
+
+* Presentation to the USGS Tech Stack Working Group on "Australia's National Map and the TerriaJS Platform" (https://www.youtube.com/playlist?list=PLwZr38uPmCbTn8BxpRXaipBmycYL21hCI)
 
 ## TerriaJS tips
 
