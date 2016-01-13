@@ -27,5 +27,3 @@ https://github.com/rsignell-usgs/ehzrap/blob/master/config/config.json#L2-L27
 
 * If the server supports CORS, then add it to the `corsDomains` list in the dataset specification file:
 https://github.com/rsignell-usgs/ehzrap/blob/master/config/config.json#L2-L27
-
-
