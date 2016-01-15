@@ -10,6 +10,8 @@ http://terria.io/DataSourceEditor/
 
 * Presentation to the USGS Tech Stack Working Group on "Australia's National Map and the TerriaJS Platform" (https://www.youtube.com/playlist?list=PLwZr38uPmCbTn8BxpRXaipBmycYL21hCI)
 
+* Presentation to the USGS Tech Stack Working Group on "Intro to Cesium": (https://www.youtube.com/watch?v=cEXneKlofbc)
+
 ## TerriaJS tips
 
 * you can set autoplay to false so that time dependent layers don't
