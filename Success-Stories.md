@@ -1,5 +1,4 @@
-* ESTOFS aggregation: We helped NOAA/CSDL create scripts to aggregate their data and deliver them with UGRID-1.0 conventions. Dataset endpoint: http://coastalmodeldev.data.noaa.gov/thredds/ESTOFSAggCatalog.html?dataset=AtlanticAggESTOFS
-Next steps: 
+* ESTOFS aggregation: We helped NOAA/CSDL create scripts to aggregate their data and deliver them with UGRID-1.0 conventions. Dataset endpoint: http://coastalmodeldev.data.noaa.gov/thredds/ESTOFSAggCatalog.html?dataset=AtlanticAggESTOFS.  Next steps: 
   * install sci-wms and/or ncWMS2 at CSDL and evaluate their performance with this rather large grid (254,565 nodes, 492,179 elements)
   * get ncISO services running
 
