@@ -16,7 +16,20 @@ http://terria.io/DataSourceEditor/
 
 * you can set autoplay to false so that time dependent layers don't
 start playing automatically, which is *never* what I want.
-https://github.com/rsignell-usgs/map/blob/rich/index.js#L241
+In the old UI: https://github.com/rsignell-usgs/map/blob/rich/index.js#L241
+In the new UI: Open up wwwroot/config.json and change it to look like this
+```
+{
+   /* Names of init files (in wwwroot/init), without the .json extension, to load by default */
+   initializationUrls: [
+       "terria",
+       "test"
+   ],
+   parameters: {
+       autoPlay: false,
+```
+In other words, just add autoPlay: false under parameters
+
 
 * You can set the initial view to be the gulf of maine
 https://github.com/rsignell-usgs/map/blob/rich/wwwroot/testing/nfwf.json#L15-L20
