@@ -28,7 +28,7 @@ In the new UI: Open up wwwroot/config.json and change it to look like this
    parameters: {
        autoPlay: false,
 ```
-In other words, just add autoPlay: false under parameters
+
 
 
 * You can set the initial view to be the gulf of maine
